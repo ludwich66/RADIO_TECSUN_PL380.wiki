@@ -42,8 +42,8 @@ _Das Blockschaltbild des PL-380 Empfängers zeigt, dass der Empfang des analogen
 1. Batterie-Ladestandsanzeige
 2. Sleep-Timer Anzeige
 3. Alarm ON / OFF Anzeige<br>
-  📢 Alarm per Radio<br>
-  🔔 Alarm durch Summer<br>
+   📢 Alarm per Radio<br>
+   🔔 Alarm durch Summer<br>
 4. Temperatur (°Fahrenheit oder °Celsius)
 5. AM (Vormittag), PM (Nachmittag) - Anzeige für 12-Stunden-Format
 6. Signal-Indikatoren<br>
