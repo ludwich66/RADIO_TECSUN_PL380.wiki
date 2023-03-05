@@ -11,7 +11,7 @@ Drücken Sie die Taste [ALARM] erneut kurz, drehen Sie den [TUNING]-Knopf, um di
 Drücken Sie schließlich die Taste [ALARM] erneut kurz, um Ihre Einstellung zu bestätigen.
 
 **Hinweis:**
-In der Alarm-Sektion bedeutet [ ] Alarm ist auf Radio eingestellt; [ ] bedeutet Alarm ist auf den Summer eingestellt oder wenn die Ecke des Displays leer bleibt, bedeutet dies, dass der Alarm ausgeschaltet ist.
+In der Alarm-Sektion bedeutet "Lautsprecher" Alarm ist auf Radio eingestellt; "Glocke" bedeutet Alarm ist auf den Summer eingestellt oder wenn die Ecke des Displays leer bleibt, bedeutet dies, dass der Alarm ausgeschaltet ist.
 
 ## RADIO HÖREN
 Drücken Sie kurz die Taste [POWER], um Ihr Radio einzuschalten.<br>
