@@ -1,5 +1,9 @@
 # TECSUN PL-380 DSP RADIO<br>Bedienungsanleitung 
 
+🔔 Glocke
+📢 Lautsprecher
+🔑 Schlüssel / Key
+
 ## PL-380 Blockschaltbild
 ![image](https://user-images.githubusercontent.com/12202733/222965982-bffa76c7-7048-4f68-9166-da5a5280db13.png)
 
@@ -139,17 +143,16 @@ Drücken Sie kurz die [VF]-Taste, um die Frequenz zu wechseln. Verwenden Sie die
 Beispiel: Für UKW 89,0 MHz geben Sie einfach 8 9 0 ein.
 1. Wenn die eingegebene Frequenz nicht vom eingestellten Band abgedeckt wird, zeigt das Display ein "Err"-Fehler-Symbol.
 
-Arbeiten mit Speicherplätzen:
-Das PL-380 verfügt über 550 Sender-Speicherplätze, davon hat jedes Band 100 Speicher für UKW, MW, LW und 250 Preset-Speicher für SW.
-
 ***
+# Arbeiten mit Speicherplätzen:
+Das PL-380 verfügt über 550 Sender-Speicherplätze, davon hat jedes Band 100 Speicher für UKW, MW, LW und 250 Preset-Speicher für SW.
 
 ### Methode 1: ATS - AUTO-TUNING-STORAGE
 Schalten Sie das Radio ein und wählen Sie das Band, für das Sie ATS ausführen möchten.
 Drücken Sie lange die [FM]- oder [MW/LW]-Taste, bis die "Preset"-Nummer (P001) in der Anzeige erscheint. Das Band wird vollständig gescannt und die Frequenzen werden gespeichert.<br>
 Für die SW-ATS-Funktion gibt es zwei Modi:<br>
-Modus A: Im SW-Band drücken Sie die [A/]-Taste lange, um ATS für Stationen in allen Kurzwellen-Bändern zu starten.<br>
-Modus B: Im SW-Band drücken Sie die [B/]-Taste lange, um ATS für Stationen im aktuellen Frequenzband zu starten.
+Modus A: Im SW-Band drücken Sie die [A/∨]-Taste lange, um ATS für Stationen in allen Kurzwellen-Bändern zu starten.<br>
+Modus B: Im SW-Band drücken Sie die [B/∧]-Taste lange, um ATS für Stationen im aktuellen Frequenzband zu starten.
 
 **Hinweis:**<br>
 Während des Auto-Tunings von FM, MW/LW oder SW (Modus A) werden vorab gespeicherte Radiosender automatisch von den neuen gefundenen Sendern überschrieben.
@@ -161,17 +164,20 @@ Mit ATS in SW (Modus B) werden die vorhandenen Speicher nicht ersetzt. Alle neu 
 
 ### Methode 3: ALLE SENDERSPEICHERPLÄTZE LÖSCHEN
 Um alle Sender-Speicherplätze zu löschen, drücken Sie kurz die [VM]-Taste, um in den VM Speicher-Modus zu gelangen. Halten Sie die [DELETE]-Taste für 3 Sekunden gedrückt, bis "dEL" angezeigt wird. Drücken Sie dann erneut die [DELETE]-Taste, um alle Speicherplätze zu löschen.
+
 **Hinweis:**
 Bitte beachten Sie, dass die Löschfunktion automatisch beendet wird, wenn "dEL" länger als 3 Sekunden ohne Bestätigung blinkt.
 
 ## EINSCHLAF-FUNKTION (SLEEP)
 Mit der Einschlaf-Funktion können Sie die Zeit einstellen, nach der das Radio automatisch ausgeschaltet wird. Die Standardeinstellung für die automatische Abschaltung beträgt 30 Minuten, wenn Sie das Radio durch kurzes Drücken der [POWER]-Taste einschalten.
 Um den Sleep-Timer zu ändern, halten Sie die [POWER]-Taste gedrückt, bis [ON / 01 ~ 120] & [SLEEP] auf dem Display erscheint. Drehen Sie den [TUNING]-Knopf, um den Sleep-Timer von 1 bis 120 Minuten einzustellen oder wählen Sie dauerhaft "On". Warten Sie 3 Sekunden, bis "SLEEP" aufhört zu blinken.
+
 **Hinweis:**<br>
 Bitte beachten Sie, dass Sie mit einem kurzen Druck auf die [POWER]-Taste den voreingestellten Sleep-Timer verwenden und mit einem langen Druck den Timer ändern können.
 
 ## EINSTELLEN DER UHRZEIT
 Um die Uhrzeit einzustellen, halten Sie die [TIME]-Taste lange gedrückt, bis die Stunden blinken. Verwenden Sie dann den [TUNING]-Knopf, um die richtige Stunde einzustellen. Kurzes Drücken der [TIME]-Taste zeigt dann die Minuten an, welche Sie ebenfalls mit dem [TUNING]-Knopf einstellen können. Zum Beenden drücken Sie erneut die [TIME]-Taste.
+
 **Hinweis:**<br>
 Alternativ können Sie die Uhrzeit auch direkt über die Tastatur eingeben.
 
@@ -195,7 +201,7 @@ Wenn Sie die [LIGHT]-Taste kurz drücken, wird das Display für 3 Sekunden beleu
 Wenn das Radio ausgeschaltet ist, drücken Sie kurz die [DISPLAY]-Taste, um die Temperatur oder Alarmzeit anzuzeigen. Wenn das Radio eingeschaltet ist, drücken Sie kurz die [DISPLAY]-Taste, um die Alarmzeit, Temperatur, Ortszeit, Signalstärke / SNR (Signal-Rauschabstand) anzuzeigen.
 
 ## TASTENSPERRE (KEY-LOCK)
-Drücken Sie die [Key]-Taste lange, um die Tastensperre zu aktivieren. Das Symbol "Key" erscheint im Display, und alle Tasten außer der [key]-Taste und dem Lautstärkeregler werden gesperrt. Drücken Sie die [key]-Taste erneut lange, um die Tastensperre zu deaktivieren.
+Drücken Sie die [🔑]-Taste lange, um die Tastensperre zu aktivieren. Das Symbol "🔑" erscheint im Display, und alle Tasten außer der [🔑]-Taste und dem Lautstärkeregler werden gesperrt. Drücken Sie die [🔑]-Taste erneut lange, um die Tastensperre zu deaktivieren.
 
 ## FM ST. TASTE (FM STEREO)
 Wenn Sie UKW-Sender über Stereo-Ohrhörer hören, drücken Sie kurz die [FM.ST]-Taste, um den Empfang auf Stereo umzustellen. "" erscheint im Display, wenn der Empfang in Stereo erfolgt.
