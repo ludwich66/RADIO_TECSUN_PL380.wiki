@@ -42,8 +42,8 @@ _Das Blockschaltbild des PL-380 Empfängers zeigt, dass der Empfang des analogen
 1. Batterie-Ladestandsanzeige
 2. Sleep-Timer Anzeige
 3. Alarm ON / OFF Anzeige<br>
-  Alarm per Radio<br>
-  Alarm durch Summer<br>
+  📢 Alarm per Radio<br>
+  🔔 Alarm durch Summer<br>
 4. Temperatur (°Fahrenheit oder °Celsius)
 5. AM (Vormittag), PM (Nachmittag) - Anzeige für 12-Stunden-Format
 6. Signal-Indikatoren<br>
@@ -58,7 +58,7 @@ _Das Blockschaltbild des PL-380 Empfängers zeigt, dass der Empfang des analogen
 11. kHz: Frequenz-Einheit für MW, LW & SW MHz: Frequenz für FM
 12. Digital-Display-Nummer (4 Ziffern)<br>
     Mit ausgeschaltetem Radio: Weltzeit, Alarm, Zeit, Temperatur<br>
-    Mit eingeschaltetem Radio: Weltzeit, Signalstärke / SNR, Alarmzeit, Temperatur, Ortszeit, Speicher-Adresse, der Meter-Band.<br>
+    Mit eingeschaltetem Radio: Weltzeit, Signalstärke / SNR, Alarmzeit, Temperatur, Ortszeit, Speicher-Adresse, das Meter-Band.<br>
 13. Preset-Speicher-Adresse
 14. Digital-Display-Nummer<br>
     Mit ausgeschaltetem Radio: Lokalzeit<br>
