@@ -88,7 +88,9 @@ Wenn sich das Radio nicht einschalten lässt, überprüfen Sie bitte Folgendes:
 * Ob genügend Akkukapazität vorhanden ist.
 * Ob die Sperrfunktion eingeschaltet ist (das Symbol wird im Display angezeigt). 
 
-## Sender einstellen:
+***
+
+# Sender einstellen:
 1. Drücken Sie kurz die [POWER]-Taste, um das Radio einzuschalten.
 1. Wählen Sie das gewünschte Frequenzband durch kurzes Drücken der [FM], [MW / LW], [SW] [∨] oder [∧]-Taste.
 1. Ziehen Sie die Teleskopantenne aus, wenn Sie UKW / KW Rundfunk empfangen, um den Empfang zu verbessern.
@@ -208,6 +210,8 @@ Wenn Sie UKW-Sender über Stereo-Ohrhörer hören, drücken Sie kurz die [FM.ST]
 
 ## AM BW TASTE (Bandbreite)
 Drücken Sie kurz die [AM BW]-Taste, um die AM-Zwischenfrequenz-Bandbreite auf 6, 4, 3, 2 oder 1 kHz einzustellen. Mit schmaleren Filtern können Störungen reduziert werden, während breitere Filter in der Regel eine bessere Klangtreue ermöglichen. Bei engen Grenzen wird der Ton dumpfer. Sie können die Bandbreiteneinstellung im MW-, LW- und SW-Band verwenden.
+
+***
 
 # SYSTEMEINSTELLUNGEN
 
