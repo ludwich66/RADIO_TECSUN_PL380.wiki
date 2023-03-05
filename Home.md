@@ -105,12 +105,12 @@ Vergewissern Sie sich, dass die Teleskopantenne vollständig ausgezogen ist, wen
 ***
 
 ## ETM (Easy-Tuning-Modus) auf UKW, Mittelwelle, Langwelle, Kurzwelle
-![image](https://user-images.githubusercontent.com/12202733/222972300-73c298c8-82e3-4d1f-a6ef-b2f773e1be43.png)
 1. Schalten Sie das Radio ein und wählen Sie das gewünschte Band, indem Sie entweder die FM (UKW), MW/LW oder SW (KW) [∨] oder [∧]-Taste drücken.
 1. Um den Easy Tuning-Modus aufzurufen, drücken Sie kurz die [ETM]-Taste, bis [ETM] auf dem Display erscheint.
 1. Drücken Sie die [ETM]-Taste lange, bis der Frequenzsuchlauf für das gewählte Band startet.
 1. Wenn der Frequenzlauf stoppt, können Sie die Sender mit dem [TUNING]-Drehknopf wählen.
 1. Durch kurzes Drücken der [VF] oder der [VM]-Taste beenden Sie den ETM-Modus. Die Anzeige hört auf zu blinken.
+![image](https://user-images.githubusercontent.com/12202733/222972300-73c298c8-82e3-4d1f-a6ef-b2f773e1be43.png)
 
 ### Speichern von Frequenzen
 1. Schalten Sie Ihr Radio ein und suchen Sie Ihren Sender.
@@ -128,18 +128,18 @@ Vergewissern Sie sich, dass die Teleskopantenne vollständig ausgezogen ist, wen
 ***
 
 ## Automatische Sendersuche
-![image](https://user-images.githubusercontent.com/12202733/222972337-d32888e1-88a9-43d2-a57f-80293d811b2d.png)
 1. Schalten Sie das Radio ein und drücken Sie kurz die [VF]-Taste, um die Frequenzanzeige blinken zu lassen.
 1. Halten Sie die [VF]-Taste gedrückt, um den automatischen Suchlauf zu starten. Der Sender wechselt nach 5 Sekunden automatisch. Die Anzeige zeigt ">>".
 1. Drücken Sie einfach die [VF]-Taste, um die Auto-Sendersuche zu beenden.
+![image](https://user-images.githubusercontent.com/12202733/222972337-d32888e1-88a9-43d2-a57f-80293d811b2d.png)
 
 ***
 
 ## Automatische Speichersuche
-![image](https://user-images.githubusercontent.com/12202733/222972368-9b8d714e-8805-41e0-b1fd-016c40d69db3.png)
 1. Schalten Sie das Radio ein und drücken Sie kurz die [VM]-Taste, um die Speicherplatzanzeige in der oberen rechten Ecke zu aktivieren. 1. Die Anzeige wechselt nach 5 Sekunden automatisch zum neuen Sender.
 1. Halten Sie die [VM]-Taste gedrückt, bis "PRESET" blinkt, um die automatische Suche nach Sendern für 5 Sekunden zu starten.
 1. Drücken Sie einfach die [VM]-Taste, um die automatische Suche zu stoppen.
+![image](https://user-images.githubusercontent.com/12202733/222972368-9b8d714e-8805-41e0-b1fd-016c40d69db3.png)
 
 ***
 
@@ -165,12 +165,12 @@ Wenn sich das Radio nicht einschalten lässt, überprüfen Sie bitte Folgendes:
 1. Wählen Sie eine der folgenden Methoden, um Ihre Lieblings-Station zu suchen:
 
 ### Methode 1: ETM (EASY-TUNING-MODE)
-![image](https://user-images.githubusercontent.com/12202733/222972509-feb31400-9052-48de-be64-4ab5de996cc6.png)
 1. Die ETM-Funktion ermöglicht es Ihnen, Sender leicht und schnell zu speichern. Es werden temporäre Speicherplätze im ETM-Mode genutzt.
 2. Drücken Sie die [ETM]-Taste kurz, um den Tuning-Modus aufzurufen. Es erscheint [ETM] auf dem Display.
 3. Drücken Sie die [ETM]-Taste, bis der automatische Sendersuchlauf innerhalb des gewählten Bandes beginnt.
 4. Wenn der Frequenzsuchlauf stoppt, können Sie mit dem [TUNING]-Drehknopf die gescannten Radiostationen abrufen.
 5. Nach einem kurzen Drücken der [VF] & [VM]-Taste verschwindet das ETM-Symbol.
+![image](https://user-images.githubusercontent.com/12202733/222972509-feb31400-9052-48de-be64-4ab5de996cc6.png)
 **Hinweise:**<br>
 * Für UKW-Sender sollten Sie die ETM-Funktion erneut ausführen, wenn Sie in einer anderen Stadt oder Land sind, um den aktuellen Senderspeicher zu nutzen.
 * Für MW-Stationen ist es empfehlenswert, die ETM-Funktion sowohl tagsüber als auch nachts durchzuführen, um mehr Stationen zu finden.
@@ -193,6 +193,7 @@ SW | 1 kHz | 5 kHz
 1. Schalten Sie das Radio ein und drücken Sie kurz die [VF]-Taste, die Frequenzanzeige blinkt.
 2. Drücken Sie die [VF]-Taste lange, um die Auto-Browse-Funktion zu aktivieren. Jeder Sender wird für 5 Sekunden angespielt.
 3. Um die Auto-Browse-Funktion zu beenden, drücken Sie einfach die [VF]-Taste.
+![image](https://user-images.githubusercontent.com/12202733/222972770-8dcc02fd-1219-4b6b-b4bf-8f9c5efabc48.png)
 **Hinweis:**<br>
 Wenn der Sendersuchlauf bei einem Sender stoppt, drücken Sie einfach die [M]-Taste, um ihn zu speichern.
 
@@ -200,6 +201,7 @@ Wenn der Sendersuchlauf bei einem Sender stoppt, drücken Sie einfach die [M]-Ta
 1. Schalten Sie das Radio durch kurzes Drücken der [VM]-Taste ein. Der Speicherplatz (Pxxx) wird oben rechts für 5 Sekunden angezeigt.
 2. Drücken Sie die [VM]-Taste lange, bis "PRESET" blinkt, um von einem zum nächsten Speicherplatz zu scannen. Jeder Sender bleibt ca. 5 Sekunden lang stehen.
 3. Um die automatische Suche zu beenden, drücken Sie einfach die [VM]-Taste.
+<img width="109" alt="image" src="https://user-images.githubusercontent.com/12202733/222972785-3ec2b2af-f8ff-4e8e-921f-0b580fa88cb1.png">
 **Hinweis:**<br>
 Lesen Sie bitte zuerst die Anleitung zum Arbeiten mit Speicherplätzen auf der nächsten Seite, bevor Sie diese Funktion nutzen.
 
@@ -220,6 +222,7 @@ Drücken Sie lange die [FM]- oder [MW/LW]-Taste, bis die "Preset"-Nummer (P001) 
 Für die SW-ATS-Funktion gibt es zwei Modi:<br>
 Modus A: Im SW-Band drücken Sie die [A/∨]-Taste lange, um ATS für Stationen in allen Kurzwellen-Bändern zu starten.<br>
 Modus B: Im SW-Band drücken Sie die [B/∧]-Taste lange, um ATS für Stationen im aktuellen Frequenzband zu starten.
+![image](https://user-images.githubusercontent.com/12202733/222972804-4db5286c-aa56-4f8e-b587-c3994898f95c.png)
 **Hinweis:**<br>
 Während des Auto-Tunings von FM, MW/LW oder SW (Modus A) werden vorab gespeicherte Radiosender automatisch von den neuen gefundenen Sendern überschrieben.
 Mit ATS in SW (Modus B) werden die vorhandenen Speicher nicht ersetzt. Alle neu gefundenen Sender werden in freie Speicherplätze gespeichert.
@@ -230,6 +233,7 @@ Mit ATS in SW (Modus B) werden die vorhandenen Speicher nicht ersetzt. Alle neu 
 
 ### Methode 3: ALLE SENDERSPEICHERPLÄTZE LÖSCHEN
 Um alle Sender-Speicherplätze zu löschen, drücken Sie kurz die [VM]-Taste, um in den VM Speicher-Modus zu gelangen. Halten Sie die [DELETE]-Taste für 3 Sekunden gedrückt, bis "dEL" angezeigt wird. Drücken Sie dann erneut die [DELETE]-Taste, um alle Speicherplätze zu löschen.
+![image](https://user-images.githubusercontent.com/12202733/222972868-91065f22-54bf-43df-8d69-f9d78ce4b483.png)
 **Hinweis:**
 Bitte beachten Sie, dass die Löschfunktion automatisch beendet wird, wenn "dEL" länger als 3 Sekunden ohne Bestätigung blinkt.
 
