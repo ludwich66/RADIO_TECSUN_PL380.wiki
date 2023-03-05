@@ -25,7 +25,7 @@ _Das Blockschaltbild des PL-380 Empfängers zeigt, dass der Empfang des analogen
 12. VF (View Frequency) & Scan-Taste (Frequenz)
 13. ETM (Easy-Tuning-Modus)-Taste
 14. Licht / Snooze
-15. LOCK-Taste [] (Tastensperre)
+15. LOCK-Taste [🔑] (Tastensperre)
 16. Zeit Einstellen [TIME]
 17. Alarm [ALARM]
 18. Ohrhörerbuchse
@@ -239,7 +239,7 @@ Bitte beachten Sie, dass die Löschfunktion automatisch beendet wird, wenn "dEL"
 
 ## EINSCHLAF-FUNKTION (SLEEP)
 Mit der Einschlaf-Funktion können Sie die Zeit einstellen, nach der das Radio automatisch ausgeschaltet wird. Die Standardeinstellung für die automatische Abschaltung beträgt 30 Minuten, wenn Sie das Radio durch kurzes Drücken der [POWER]-Taste einschalten.
-Um den Sleep-Timer zu ändern, halten Sie die [POWER]-Taste gedrückt, bis [ON / 01 ~ 120] & [SLEEP] auf dem Display erscheint. Drehen Sie den [TUNING]-Knopf, um den Sleep-Timer von 1 bis 120 Minuten einzustellen oder wählen Sie dauerhaft "On". Warten Sie 3 Sekunden, bis "SLEEP" aufhört zu blinken.
+Um den Sleep-Timer zu ändern, halten Sie die [POWER]-Taste gedrückt, bis [ON / 01 bis 120] & [SLEEP] auf dem Display erscheint. Drehen Sie den [TUNING]-Knopf, um den Sleep-Timer von 1 bis 120 Minuten einzustellen oder wählen Sie dauerhaft "On". Warten Sie 3 Sekunden, bis "SLEEP" aufhört zu blinken.
 **Hinweis:**<br>
 Bitte beachten Sie, dass Sie mit einem kurzen Druck auf die [POWER]-Taste den voreingestellten Sleep-Timer verwenden und mit einem langen Druck den Timer ändern können.
 
@@ -249,20 +249,18 @@ Um die Uhrzeit einzustellen, halten Sie die [TIME]-Taste lange gedrückt, bis di
 Alternativ können Sie die Uhrzeit auch direkt über die Tastatur eingeben.
 
 ## EINSTELLEN DER WECKZEIT
-Um die Weckzeit einzustellen, halten Sie die [ALARM]-Taste lange gedrückt, bis "HOUR" und "AL" auf dem Display blinken. Verwenden Sie den [TUNING]-Knopf, um die Stunden einzustellen. Kurzes Drücken der [ALARM]-Taste zeigt dann die Minuten an, welche Sie ebenfalls mit dem [TUNING]-Knopf einstellen können. Während das "SLEEP"-Symbol blinkt, können Sie den [TUNING]-Knopf verwenden, um einen Auto-Alarm-Aus-Timer von 1-90 Minuten auszuwählen. Kurzes Drücken der [ALARM]-Taste bestätigt Ihre Einstellungen. Wenn Sie durch den Summer geweckt werden möchten, sehen Sie ein "" auf dem Display. Wenn Sie mit einem Radiosender geweckt werden möchten, drücken Sie zweimal kurz "". Zum Ausschalten der Alarm-Funktion drücken Sie erneut kurz die [ALARM]-Taste. Beachten Sie, dass "" und "" im Display verschwinden.
+Um die Weckzeit einzustellen, halten Sie die [ALARM]-Taste lange gedrückt, bis "HOUR" und "AL" auf dem Display blinken. Verwenden Sie den [TUNING]-Knopf, um die Stunden einzustellen. Kurzes Drücken der [ALARM]-Taste zeigt dann die Minuten an, welche Sie ebenfalls mit dem [TUNING]-Knopf einstellen können. Während das "SLEEP"-Symbol blinkt, können Sie den [TUNING]-Knopf verwenden, um einen Auto-Alarm-Aus-Timer von 1-90 Minuten auszuwählen. Kurzes Drücken der [ALARM]-Taste bestätigt Ihre Einstellungen. Wenn Sie durch den Summer geweckt werden möchten, sehen Sie ein "🔔" auf dem Display. Wenn Sie mit einem Radiosender geweckt werden möchten, drücken Sie zweimal kurz "📢". Zum Ausschalten der Alarm-Funktion drücken Sie erneut kurz die [ALARM]-Taste. Beachten Sie, dass "🔔" und "📢" im Display verschwinden.
 
 ## WECKRADIOSENDER EINSTELLEN
-Um Ihren Lieblings-Alarm-Radiosender zu speichern, schalten Sie das Radio ein und wählen Sie den gewünschten Sender und die gewünschte Lautstärke. Drücken Sie kurz die [M]-Taste, um den Radiosender zu speichern. Kurzes Drücken der [ALARM]-Taste zeigt den voreingestellten Alarm an, welchen Sie mit "" bestätigen können.
+Um Ihren Lieblings-Alarm-Radiosender zu speichern, schalten Sie das Radio ein und wählen Sie den gewünschten Sender und die gewünschte Lautstärke. Drücken Sie kurz die [M]-Taste, um den Radiosender zu speichern. Kurzes Drücken der [ALARM]-Taste zeigt den voreingestellten Alarm an, der mit "📢" angezeigt wird.
 
 ## SNOOZE (Weckwiederholung) / LIGHT-FUNKTION
 Wenn der Alarm mit Summer oder Radioempfang aktiviert ist, können Sie [LIGHT / SNOOZE] drücken, um den Alarm zu wiederholen. Das Radio wird für weitere 5 Minuten ausgeschaltet und weckt Sie erneut.
 Wenn Sie die [LIGHT]-Taste kurz drücken, wird das Display für 3 Sekunden beleuchtet. Wenn Sie die [LIGHT]-Taste lange drücken, bleibt die Beleuchtung dauerhaft aktiv. Wenn Sie die [LIGHT / SNOOZE]-Taste erneut drücken, wird das Licht ausgeschaltet.
 
 ## ALARM AUSSCHALTEN
-* WECKEN MIT RADIO:
-> Um den Alarm auszuschalten, wenn das Gerät per Radio weckt, drücken Sie zweimal die [POWER]-Taste.
-* WECKEN MIT SUMMER:
-> Um den Alarm auszuschalten, wenn das Gerät durch Summer weckt, drücken Sie die [POWER]-Taste einmal.
+* WECKEN MIT RADIO: Um den Alarm auszuschalten, wenn das Gerät per Radio weckt, drücken Sie zweimal die [POWER]-Taste.
+* WECKEN MIT SUMMER: Um den Alarm auszuschalten, wenn das Gerät durch Summer weckt, drücken Sie die [POWER]-Taste einmal.
 
 ## DISPLAY MODE
 Wenn das Radio ausgeschaltet ist, drücken Sie kurz die [DISPLAY]-Taste, um die Temperatur oder Alarmzeit anzuzeigen. Wenn das Radio eingeschaltet ist, drücken Sie kurz die [DISPLAY]-Taste, um die Alarmzeit, Temperatur, Ortszeit, Signalstärke / SNR (Signal-Rauschabstand) anzuzeigen.
@@ -271,7 +269,7 @@ Wenn das Radio ausgeschaltet ist, drücken Sie kurz die [DISPLAY]-Taste, um die 
 Drücken Sie die [🔑]-Taste lange, um die Tastensperre zu aktivieren. Das Symbol "🔑" erscheint im Display, und alle Tasten außer der [🔑]-Taste und dem Lautstärkeregler werden gesperrt. Drücken Sie die [🔑]-Taste erneut lange, um die Tastensperre zu deaktivieren.
 
 ## FM ST. TASTE (FM STEREO)
-Wenn Sie UKW-Sender über Stereo-Ohrhörer hören, drücken Sie kurz die [FM.ST]-Taste, um den Empfang auf Stereo umzustellen. "" erscheint im Display, wenn der Empfang in Stereo erfolgt.
+Wenn Sie UKW-Sender über Stereo-Ohrhörer hören, drücken Sie kurz die [FM.ST]-Taste, um den Empfang auf Stereo umzustellen. "SYMBOL 16" erscheint im Display, wenn der Empfang in Stereo erfolgt.
 
 ## AM BW TASTE (Bandbreite)
 Drücken Sie kurz die [AM BW]-Taste, um die AM-Zwischenfrequenz-Bandbreite auf 6, 4, 3, 2 oder 1 kHz einzustellen. Mit schmaleren Filtern können Störungen reduziert werden, während breitere Filter in der Regel eine bessere Klangtreue ermöglichen. Bei engen Grenzen wird der Ton dumpfer. Sie können die Bandbreiteneinstellung im MW-, LW- und SW-Band verwenden.
