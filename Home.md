@@ -90,8 +90,8 @@ _Das Blockschaltbild des PL-380 Empfängers zeigt, dass der Empfang des analogen
 1. Drücken Sie kurz die [ALARM]-Taste erneut, um die Alarmdauer (1-90 Minuten) einzustellen.
 1. Drücken Sie erneut kurz die [ALARM]-Taste, um die Einstellung zu speichern.<br>
 
-**Hinweis:** <br>
-Das Alarm-Symbol [SPEAKER] bedeutet, dass Sie mit dem Radio geweckt werden, das Glockensymbol [GLOCKE] bedeutet, dass Sie per Signalton geweckt werden. Wenn im Timer-Bereich nichts angezeigt wird, ist der Alarm ausgeschaltet.
+> **Hinweis:** <br>
+> Das Alarm-Symbol [SPEAKER] bedeutet, dass Sie mit dem Radio geweckt werden, das Glockensymbol [GLOCKE] bedeutet, dass Sie per Signalton geweckt werden. Wenn im Timer-Bereich nichts angezeigt wird, ist der Alarm ausgeschaltet.
 
 ### Radio hören:
 1. Drücken Sie kurz die [POWER]-Taste, um das Radio einzuschalten.
@@ -100,8 +100,8 @@ Das Alarm-Symbol [SPEAKER] bedeutet, dass Sie mit dem Radio geweckt werden, das 
 1. Sie können auch die Frequenz direkt über die Zifferntasten eingeben.
 1. Die Lautstärke kann mit dem [VOLUME]-Drehregler im Bereich von 00-30 geändert werden.<br>
 
-**Hinweis:**<br>
-Vergewissern Sie sich, dass die Teleskopantenne vollständig ausgezogen ist, wenn Sie SW (Kurzwelle) oder FM (UKW) hören.
+> **Hinweis:**<br>
+> Vergewissern Sie sich, dass die Teleskopantenne vollständig ausgezogen ist, wenn Sie SW (Kurzwelle) oder FM (UKW) hören.
 
 ***
 ***
@@ -153,11 +153,11 @@ Vergewissern Sie sich, dass die Teleskopantenne vollständig ausgezogen ist, wen
 Ein- und Ausschalten des Radios<br>
 Drücken Sie die [POWER]-Taste kurz, um das Radio ein- oder auszuschalten.<br>
 
-**Hinweis:**<br>
-Wenn sich das Radio nicht einschalten lässt, überprüfen Sie bitte Folgendes:
-* Ob die Batterien korrekt eingesetzt wurden.
-* Ob genügend Akkukapazität vorhanden ist.
-* Ob die Sperrfunktion eingeschaltet ist (das Symbol wird im Display angezeigt). 
+> **Hinweis:**<br>
+> Wenn sich das Radio nicht einschalten lässt, überprüfen Sie bitte Folgendes:
+> * Ob die Batterien korrekt eingesetzt wurden.
+> * Ob genügend Akkukapazität vorhanden ist.
+> * Ob die Sperrfunktion eingeschaltet ist (das Symbol wird im Display angezeigt). 
 
 ***
 
@@ -199,8 +199,8 @@ SW | 1 kHz | 5 kHz
 3. Um die Auto-Browse-Funktion zu beenden, drücken Sie einfach die [VF]-Taste.<br>
 ![image](https://user-images.githubusercontent.com/12202733/222972770-8dcc02fd-1219-4b6b-b4bf-8f9c5efabc48.png)<br>
 
-**Hinweis:**<br>
-Wenn der Sendersuchlauf bei einem Sender stoppt, drücken Sie einfach die [M]-Taste, um ihn zu speichern.
+> **Hinweis:**<br>
+> Wenn der Sendersuchlauf bei einem Sender stoppt, drücken Sie einfach die [M]-Taste, um ihn zu speichern.
 
 ### Methode 4: Automatische Speicherplatzsuche
 1. Schalten Sie das Radio durch kurzes Drücken der [VM]-Taste ein. Der Speicherplatz (Pxxx) wird oben rechts für 5 Sekunden angezeigt.
@@ -208,16 +208,16 @@ Wenn der Sendersuchlauf bei einem Sender stoppt, drücken Sie einfach die [M]-Ta
 3. Um die automatische Suche zu beenden, drücken Sie einfach die [VM]-Taste.<br>
 <img width="109" alt="image" src="https://user-images.githubusercontent.com/12202733/222972785-3ec2b2af-f8ff-4e8e-921f-0b580fa88cb1.png">
 
-**Hinweis:**<br>
-Lesen Sie bitte zuerst die Anleitung zum Arbeiten mit Speicherplätzen auf der nächsten Seite, bevor Sie diese Funktion nutzen.
+> **Hinweis:**<br>
+> Lesen Sie bitte zuerst die Anleitung zum Arbeiten mit Speicherplätzen auf der nächsten Seite, bevor Sie diese Funktion nutzen.
 
 ### Methode 5: Direkte Frequenzeingabe:
 Drücken Sie kurz die [VF]-Taste, um die Frequenz zu wechseln. Verwenden Sie die Zifferntasten [0]-[9], um die Senderfrequenz direkt einzugeben.<br>
 
-**Hinweis:**<br>
-1. Bei UKW-Frequenzen ignorieren Sie den Dezimalpunkt.
-Beispiel: Für UKW 89,0 MHz geben Sie einfach 8 9 0 ein.
-1. Wenn die eingegebene Frequenz nicht vom eingestellten Band abgedeckt wird, zeigt das Display ein "Err"-Fehler-Symbol.
+> **Hinweis:**<br>
+> 1. Bei UKW-Frequenzen ignorieren Sie den Dezimalpunkt.
+> Beispiel: Für UKW 89,0 MHz geben Sie einfach 8 9 0 ein.
+> 1. Wenn die eingegebene Frequenz nicht vom eingestellten Band abgedeckt wird, zeigt das Display ein "Err"-Fehler-Symbol.
 
 ***
 # Arbeiten mit Speicherplätzen:
