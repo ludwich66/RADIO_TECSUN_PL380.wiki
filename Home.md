@@ -175,10 +175,10 @@ Drücken Sie die [POWER]-Taste kurz, um das Radio ein- oder auszuschalten.<br>
 5. Nach einem kurzen Drücken der [VF] & [VM]-Taste verschwindet das ETM-Symbol.<br>
 ![image](https://user-images.githubusercontent.com/12202733/222972509-feb31400-9052-48de-be64-4ab5de996cc6.png)<br>
 
-**Hinweise:**<br>
-* Für UKW-Sender sollten Sie die ETM-Funktion erneut ausführen, wenn Sie in einer anderen Stadt oder Land sind, um den aktuellen Senderspeicher zu nutzen.
-* Für MW-Stationen ist es empfehlenswert, die ETM-Funktion sowohl tagsüber als auch nachts durchzuführen, um mehr Stationen zu finden.
-* Für SW-Stationen ist es empfehlenswert, die ETM-Funktion morgens, mittags und nachts durchzuführen, da das Sendesignal von SW sehr instabil ist.
+> **Hinweis:**<br>
+> * Für UKW-Sender sollten Sie die ETM-Funktion erneut ausführen, wenn Sie in einer anderen Stadt oder Land sind, um den aktuellen Senderspeicher zu nutzen.
+> * Für MW-Stationen ist es empfehlenswert, die ETM-Funktion sowohl tagsüber als auch nachts durchzuführen, um mehr Stationen zu finden.
+> * Für SW-Stationen ist es empfehlenswert, die ETM-Funktion morgens, mittags und nachts durchzuführen, da das Sendesignal von SW sehr instabil ist.
       
 ### Methode 2: Manuelle Abstimmung
 1. Schalten Sie das Radio ein und drücken Sie kurz die [VF]-Taste, um in den Frequenzmodus zu wechseln.
@@ -231,9 +231,9 @@ Modus A: Im SW-Band drücken Sie die [A/∨]-Taste lange, um ATS für Stationen 
 Modus B: Im SW-Band drücken Sie die [B/∧]-Taste lange, um ATS für Stationen im aktuellen Frequenzband zu starten.<br>
 ![image](https://user-images.githubusercontent.com/12202733/222972804-4db5286c-aa56-4f8e-b587-c3994898f95c.png)<br>
 
-**Hinweis:**<br>
-Während des Auto-Tunings von FM, MW/LW oder SW (Modus A) werden vorab gespeicherte Radiosender automatisch von den neuen gefundenen Sendern überschrieben.
-Mit ATS in SW (Modus B) werden die vorhandenen Speicher nicht ersetzt. Alle neu gefundenen Sender werden in freie Speicherplätze gespeichert.
+> **Hinweis:**<br>
+> Während des Auto-Tunings von FM, MW/LW oder SW (Modus A) werden vorab gespeicherte Radiosender automatisch von den neuen gefundenen Sendern überschrieben.
+> Mit ATS in SW (Modus B) werden die vorhandenen Speicher nicht ersetzt. Alle neu gefundenen Sender werden in freie Speicherplätze gespeichert.
 
 ### Methode 2: MANUELLES SPEICHERN DER SENDER
 1. Stellen Sie den gewünschten Sender ein und drücken Sie einmal die [M]-Taste, bis die blinkende PRESET-Nummer im Display erscheint.
@@ -243,21 +243,21 @@ Mit ATS in SW (Modus B) werden die vorhandenen Speicher nicht ersetzt. Alle neu 
 Um alle Sender-Speicherplätze zu löschen, drücken Sie kurz die [VM]-Taste, um in den VM Speicher-Modus zu gelangen. Halten Sie die [DELETE]-Taste für 3 Sekunden gedrückt, bis "dEL" angezeigt wird. Drücken Sie dann erneut die [DELETE]-Taste, um alle Speicherplätze zu löschen.<br>
 ![image](https://user-images.githubusercontent.com/12202733/222972868-91065f22-54bf-43df-8d69-f9d78ce4b483.png)<br>
 
-**Hinweis:**<br>
-Bitte beachten Sie, dass die Löschfunktion automatisch beendet wird, wenn "dEL" länger als 3 Sekunden ohne Bestätigung blinkt.
+> **Hinweis:**<br>
+> Bitte beachten Sie, dass die Löschfunktion automatisch beendet wird, wenn "dEL" länger als 3 Sekunden ohne Bestätigung blinkt.
 
 ## EINSCHLAF-FUNKTION (SLEEP)
 Mit der Einschlaf-Funktion können Sie die Zeit einstellen, nach der das Radio automatisch ausgeschaltet wird. Die Standardeinstellung für die automatische Abschaltung beträgt 30 Minuten, wenn Sie das Radio durch kurzes Drücken der [POWER]-Taste einschalten.
 Um den Sleep-Timer zu ändern, halten Sie die [POWER]-Taste gedrückt, bis [ON / 01 bis 120] & [SLEEP] auf dem Display erscheint. Drehen Sie den [TUNING]-Knopf, um den Sleep-Timer von 1 bis 120 Minuten einzustellen oder wählen Sie dauerhaft "On". Warten Sie 3 Sekunden, bis "SLEEP" aufhört zu blinken.<br>
 
-**Hinweis:**<br>
-Bitte beachten Sie, dass Sie mit einem kurzen Druck auf die [POWER]-Taste den voreingestellten Sleep-Timer verwenden und mit einem langen Druck den Timer ändern können.
+> **Hinweis:**<br>
+> Bitte beachten Sie, dass Sie mit einem kurzen Druck auf die [POWER]-Taste den voreingestellten Sleep-Timer verwenden und mit einem langen Druck den Timer ändern können.
 
 ## EINSTELLEN DER UHRZEIT
 Um die Uhrzeit einzustellen, halten Sie die [TIME]-Taste lange gedrückt, bis die Stunden blinken. Verwenden Sie dann den [TUNING]-Knopf, um die richtige Stunde einzustellen. Kurzes Drücken der [TIME]-Taste zeigt dann die Minuten an, welche Sie ebenfalls mit dem [TUNING]-Knopf einstellen.<br>
 
-**Hinweis:**<br>
-Alternativ können Sie die Uhrzeit auch direkt über die Tastatur eingeben.
+> **Hinweis:**<br>
+> Alternativ können Sie die Uhrzeit auch direkt über die Tastatur eingeben.
 
 ## EINSTELLEN DER WECKZEIT
 Um die Weckzeit einzustellen, halten Sie die [ALARM]-Taste lange gedrückt, bis "HOUR" und "AL" auf dem Display blinken. Verwenden Sie den [TUNING]-Knopf, um die Stunden einzustellen. Kurzes Drücken der [ALARM]-Taste zeigt dann die Minuten an, welche Sie ebenfalls mit dem [TUNING]-Knopf einstellen können. Während das "SLEEP"-Symbol blinkt, können Sie den [TUNING]-Knopf verwenden, um einen Auto-Alarm-Aus-Timer von 1-90 Minuten auszuwählen. Kurzes Drücken der [ALARM]-Taste bestätigt Ihre Einstellungen. Wenn Sie durch den Summer geweckt werden möchten, sehen Sie ein "🔔" auf dem Display. Wenn Sie mit einem Radiosender geweckt werden möchten, drücken Sie zweimal kurz "📢". Zum Ausschalten der Alarm-Funktion drücken Sie erneut kurz die [ALARM]-Taste. Beachten Sie, dass "🔔" und "📢" im Display verschwinden.
@@ -309,15 +309,15 @@ Schalten Sie das Radio aus und halten Sie die Taste [🔕/0] gedrückt, bis "OFF
 Das Radio verfügt über eine intelligente Beleuchtungs-Funktion, die die Hintergrundbeleuchtung für 3 Sekunden einschaltet, wenn Sie Sender einstellen oder eine Taste betätigen.
 Um die Funktion auszuschalten, halten Sie die Taste [] gedrückt, wenn das Radio ausgeschaltet ist, bis das Display "OFF" anzeigt. Um sie wieder einzuschalten, drücken Sie lange auf die Taste [], bis "ON" im Display erscheint.<br>
 
-**Hinweis:**<br>
-Nach dem Abschalten der intelligenten Beleuchtungs-Funktion können Sie die [LIGHT / SNOOZE]-Taste weiterhin verwenden, um die Hintergrundbeleuchtung ein- oder auszuschalten.
+> **Hinweis:**<br>
+> Nach dem Abschalten der intelligenten Beleuchtungs-Funktion können Sie die [LIGHT / SNOOZE]-Taste weiterhin verwenden, um die Hintergrundbeleuchtung ein- oder auszuschalten.
 
 ## EIN- / AUSSCHALTEN DER LADEFUNKTION & WECHSELN DER BATTERIEVERBRAUCHSANZEIGE:
 AKKU:<br>
 Um die Verbrauchsanzeige für NiMh Akkus anzupassen und die Ladefunktion zu aktivieren, drücken und halten Sie die Taste bis "CHA On" & "NI-MH BAT" 🔋 angezeigt werden. Verwenden Sie dazu das mitgelieferte USB-Kabel.<br>
 
-**Hinweis:**<br>
-Wenn Sie Akkus verwenden möchten, sollten Sie das Radio auf NiMh Akkus umschalten, damit die Ladestandsanzeige korrekt angezeigt wird und die Ladefunktion aktiviert wird.
+> **Hinweis:**<br>
+> Wenn Sie Akkus verwenden möchten, sollten Sie das Radio auf NiMh Akkus umschalten, damit die Ladestandsanzeige korrekt angezeigt wird und die Ladefunktion aktiviert wird.
 
 ## Eine externe Antenne Nutzen
 Wenn Sie die Kurzwellen- oder UKW-Empfangsleistung verbessern möchten, verwenden Sie die mitgelieferte externe Antenne, indem Sie ein Ende an die ausgezogene Antenne des Radios anschließen und das andere Ende z.B. am Fenster befestigen. Dies kann den FM/SW-Empfang verbessern.
@@ -329,9 +329,9 @@ Es gibt zwei Möglichkeiten, das Radio aufzuladen:
 1. Verwenden Sie einen beliebigen externen 5V-Adapter mit USB-Stecker. (Radioseitig: Mini-USB) Schließen Sie den Adapter an das Radio an und das Symbol auf dem Display zeigt den ungefähren Ladestand an. Bei vollständig aufgeladenen Akkus hört die Ladestandsanzeige auf zu blinken.
 2. Sie können das Radio auch mit jedem beliebigen USB-Ladekabel an Ihrem Computer aufladen.<br>   
  
-**Hinweise zur Ladeleistung:**
-1. Nutzen Sie die Akkus möglichst bis die Ladestandsanzeige „leer“ zeigt. Dauerhaftes und frühzeitiges Laden schadet der Akkukapazität.
-2. Verwenden Sie nur gleichartige oder vollständig geladene Akkus/Batterien.<br>
+> **Hinweise zur Ladeleistung:**
+> 1. Nutzen Sie die Akkus möglichst bis die Ladestandsanzeige „leer“ zeigt. Dauerhaftes und frühzeitiges Laden schadet der Akkukapazität.
+> 2. Verwenden Sie nur gleichartige oder vollständig geladene Akkus/Batterien.<br>
 
 **ACHTUNG:**<br>
 Wenn Sie nicht-wiederaufladbare Batterien im Radio aufladen, kann dies zum Auslaufen oder zum Platzen der Batterien führen. Ihr Radio könnte beschädigt werden.
