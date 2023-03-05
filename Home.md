@@ -254,7 +254,7 @@ Um den Sleep-Timer zu ändern, halten Sie die [POWER]-Taste gedrückt, bis [ON /
 Bitte beachten Sie, dass Sie mit einem kurzen Druck auf die [POWER]-Taste den voreingestellten Sleep-Timer verwenden und mit einem langen Druck den Timer ändern können.
 
 ## EINSTELLEN DER UHRZEIT
-Um die Uhrzeit einzustellen, halten Sie die [TIME]-Taste lange gedrückt, bis die Stunden blinken. Verwenden Sie dann den [TUNING]-Knopf, um die richtige Stunde einzustellen. Kurzes Drücken der [TIME]-Taste zeigt dann die Minuten an, welche Sie ebenfalls mit dem [TUNING]-Knopf einst<br>
+Um die Uhrzeit einzustellen, halten Sie die [TIME]-Taste lange gedrückt, bis die Stunden blinken. Verwenden Sie dann den [TUNING]-Knopf, um die richtige Stunde einzustellen. Kurzes Drücken der [TIME]-Taste zeigt dann die Minuten an, welche Sie ebenfalls mit dem [TUNING]-Knopf einstellen.<br>
 
 **Hinweis:**<br>
 Alternativ können Sie die Uhrzeit auch direkt über die Tastatur eingeben.
