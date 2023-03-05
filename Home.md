@@ -9,6 +9,66 @@
 
 _Das Blockschaltbild des PL-380 Empfängers zeigt, dass der Empfang des analogen AM/FM-Rundfunksignals über den DSP-si4734-Mikrochip von Silicon Labs aus den USA erfolgt. Dieser Chip nutzt modernste Software-Technologien und HF-Prinzipien, um das Signal zu digitalisieren. Durch diese Technologie können die Empfindlichkeit, Trennschärfe, das Signal-Rauschverhältnis sowie das Anti-Interferenzverhalten des Empfängers erheblich verbessert werden. _
 
+## Bedienelemente
+![image](https://user-images.githubusercontent.com/12202733/222970866-0e5e1361-7acf-4673-baaa-95092a31df06.png)
+
+## Beschreibung der Bedienelemente
+1. POWER-On/Off
+2. Display-Taste
+3. FM ST (UKW in Stereo)
+4. FM / ATS-Taste (UKW-Band-Selektor & Auto Tuning Storage)
+5. MW / LW-Taste (MW / LW-Band-Selektor & Auto Tuning Storage)
+6. SW / ATS-Taste (Kurzwelle-Band-Selektor & Auto Tuning Storage)
+7. ENTER / DELETE-Taste
+8. Zifferntasten 0 - 9
+9. Speicher-Taste [M] (Speichern von Sendern) / Akkus Typ-Selektor
+10. AM / BW-Taste (AM ZF-Bandbreite Selektor)
+11. VM (View Memory) & Scan-Taste (Memory)
+12. VF (View Frequency) & Scan-Taste (Frequenz)
+13. ETM (Easy-Tuning-Modus)-Taste
+14. Licht / Snooze
+15. LOCK-Taste [] (Tastensperre)
+16. Zeit Einstellen [TIME]
+17. Alarm [ALARM]
+18. Ohrhörerbuchse
+19. USB 5V DC-IN-Buchse
+20. FM und SW Teleskopantenne
+21. Multifunktions-Drehknopf
+22. Standfuß
+23. Lautstärkeregler (00-30)
+24. Batteriefach (3x MIGNON, UM3, AA)
+
+## Display
+![image](https://user-images.githubusercontent.com/12202733/222971039-ede5db0b-bd47-4d47-9248-0f40816d0e8f.png)
+
+1. Batterie-Ladestandsanzeige
+2. Sleep-Timer Anzeige
+3. Alarm ON / OFF Anzeige<br>
+  Alarm per Radio<br>
+  Alarm durch Summer<br>
+4. Temperatur (°Fahrenheit oder °Celsius)
+5. AM (Vormittag), PM (Nachmittag) - Anzeige für 12-Stunden-Format
+6. Signal-Indikatoren<br>
+   dBµ: Signalstärke Einheit (Dezibelmycrovolt)<br>
+   dB: Signal to Noise Ratio / Signal-Rauschabstand<br>
+7. Alarm Zeitanzeige
+8. SW-Meter-Band-Anzeige / Kurzwelle-Bandanzeige
+9. ETM-Indikator / Einfache-Senderabstimmung-Symbol
+10. Tuning-Geschwindigkeit:<br>
+    " > " Fein Tuning<br>
+    " >> " Grob Tuning<br>
+11. kHz: Frequenz-Einheit für MW, LW & SW MHz: Frequenz für FM
+12. Digital-Display-Nummer (4 Ziffern)<br>
+    Mit ausgeschaltetem Radio: Weltzeit, Alarm, Zeit, Temperatur<br>
+    Mit eingeschaltetem Radio: Weltzeit, Signalstärke / SNR, Alarmzeit, Temperatur, Ortszeit, Speicher-Adresse, der Meter-Band.<br>
+13. Preset-Speicher-Adresse
+14. Digital-Display-Nummer<br>
+    Mit ausgeschaltetem Radio: Lokalzeit<br>
+    Mit eingeschaltetem Radio: Frequenz-Anzeige, Display-Band
+15. Key-Lock-Anzeige / Tastensperre
+16. UKW-Stereo-Statusanzeige
+17. Band-Indikator (UKW, MW, SW, LW)
+18. Akku / Batterie-Anzeige
 
 ## KURZANLEITUNG
 
