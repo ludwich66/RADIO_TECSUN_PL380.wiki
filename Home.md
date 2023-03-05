@@ -55,10 +55,11 @@ _Das Blockschaltbild des PL-380 Empfängers zeigt, dass der Empfang des analogen
 10. Tuning-Geschwindigkeit:<br>
     " > " Fein Tuning<br>
     " >> " Grob Tuning<br>
-11. kHz: Frequenz-Einheit für MW, LW & SW MHz: Frequenz für FM
+11. kHz: Frequenz-Einheit für MW, LW & SW <br>
+    MHz: Frequenz für FM
 12. Digital-Display-Nummer (4 Ziffern)<br>
     Mit ausgeschaltetem Radio: Weltzeit, Alarm, Zeit, Temperatur<br>
-    Mit eingeschaltetem Radio: Weltzeit, Signalstärke / SNR, Alarmzeit, Temperatur, Ortszeit, Speicher-Adresse, das Meter-Band.<br>
+    Mit eingeschaltetem Radio: Weltzeit, Signalstärke / SNR, Alarmzeit, Temperatur, Ortszeit, Speicher-Adresse, das Meter-Band.
 13. Preset-Speicher-Adresse
 14. Digital-Display-Nummer<br>
     Mit ausgeschaltetem Radio: Lokalzeit<br>
