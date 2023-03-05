@@ -37,8 +37,7 @@ _Das Blockschaltbild des PL-380 Empfängers zeigt, dass der Empfang des analogen
 24. Batteriefach (3x MIGNON, UM3, AA)
 
 ## Display
-![image](https://user-images.githubusercontent.com/12202733/222971039-ede5db0b-bd47-4d47-9248-0f40816d0e8f.png)
-
+![image](https://user-images.githubusercontent.com/12202733/222971039-ede5db0b-bd47-4d47-9248-0f40816d0e8f.png)<br>
 1. Batterie-Ladestandsanzeige
 2. Sleep-Timer Anzeige
 3. Alarm ON / OFF Anzeige<br>
@@ -89,7 +88,7 @@ _Das Blockschaltbild des PL-380 Empfängers zeigt, dass der Empfang des analogen
 1. Drücken Sie die [ALARM]-Taste. Verwenden Sie den [TUNING]-Knopf, um die "Stunde" einzustellen.
 1. Drücken Sie kurz die [ALARM]-Taste erneut, um die "Minute" einzustellen. Verwenden Sie den [TUNING]-Knopf, um die "Minute" zu ändern.
 1. Drücken Sie kurz die [ALARM]-Taste erneut, um die Alarmdauer (1-90 Minuten) einzustellen.
-1. Drücken Sie erneut kurz die [ALARM]-Taste, um die Einstellung zu speichern.
+1. Drücken Sie erneut kurz die [ALARM]-Taste, um die Einstellung zu speichern.<br>
 **Hinweis:**<br>
 Das Alarm-Symbol [SPEAKER] bedeutet, dass Sie mit dem Radio geweckt werden, das Glockensymbol [GLOCKE] bedeutet, dass Sie per Signalton geweckt werden. Wenn im Timer-Bereich nichts angezeigt wird, ist der Alarm ausgeschaltet.
 
@@ -98,7 +97,7 @@ Das Alarm-Symbol [SPEAKER] bedeutet, dass Sie mit dem Radio geweckt werden, das 
 1. Verwenden Sie die [FM]-Taste, um das UKW-Band und die [MW/LW]-Taste, um Mittel- oder Langwelle zu wählen. Verwenden Sie die [∨] oder [∧]-Taste, um Kurzwellenbereiche auszuwählen. Das ausgewählte Band wird kurz im Display angezeigt (120, 90, 75, 60, 49, 41, 31, 25, 22, 19, 16, 15, 13 Meter Band).
 1. Verwenden Sie den [TUNING]-Knopf, um den gewünschten Radiosender zu finden. 
 1. Sie können auch die Frequenz direkt über die Zifferntasten eingeben.
-1. Die Lautstärke kann mit dem [VOLUME]-Drehregler im Bereich von 00-30 geändert werden.
+1. Die Lautstärke kann mit dem [VOLUME]-Drehregler im Bereich von 00-30 geändert werden.<br>
 **Hinweis:**<br>
 Vergewissern Sie sich, dass die Teleskopantenne vollständig ausgezogen ist, wenn Sie SW (Kurzwelle) oder FM (UKW) hören.
 
@@ -110,8 +109,8 @@ Vergewissern Sie sich, dass die Teleskopantenne vollständig ausgezogen ist, wen
 1. Um den Easy Tuning-Modus aufzurufen, drücken Sie kurz die [ETM]-Taste, bis [ETM] auf dem Display erscheint.
 1. Drücken Sie die [ETM]-Taste lange, bis der Frequenzsuchlauf für das gewählte Band startet.
 1. Wenn der Frequenzlauf stoppt, können Sie die Sender mit dem [TUNING]-Drehknopf wählen.
-1. Durch kurzes Drücken der [VF] oder der [VM]-Taste beenden Sie den ETM-Modus. Die Anzeige hört auf zu blinken.
-![image](https://user-images.githubusercontent.com/12202733/222972300-73c298c8-82e3-4d1f-a6ef-b2f773e1be43.png)
+1. Durch kurzes Drücken der [VF] oder der [VM]-Taste beenden Sie den ETM-Modus. Die Anzeige hört auf zu blinken.<br>
+![image](https://user-images.githubusercontent.com/12202733/222972300-73c298c8-82e3-4d1f-a6ef-b2f773e1be43.png)<br>
 
 ### Speichern von Frequenzen
 1. Schalten Sie Ihr Radio ein und suchen Sie Ihren Sender.
@@ -131,8 +130,8 @@ Vergewissern Sie sich, dass die Teleskopantenne vollständig ausgezogen ist, wen
 ## Automatische Sendersuche
 1. Schalten Sie das Radio ein und drücken Sie kurz die [VF]-Taste, um die Frequenzanzeige blinken zu lassen.
 1. Halten Sie die [VF]-Taste gedrückt, um den automatischen Suchlauf zu starten. Der Sender wechselt nach 5 Sekunden automatisch. Die Anzeige zeigt ">>".
-1. Drücken Sie einfach die [VF]-Taste, um die Auto-Sendersuche zu beenden.
-![image](https://user-images.githubusercontent.com/12202733/222972337-d32888e1-88a9-43d2-a57f-80293d811b2d.png)
+1. Drücken Sie einfach die [VF]-Taste, um die Auto-Sendersuche zu beenden.<br>
+![image](https://user-images.githubusercontent.com/12202733/222972337-d32888e1-88a9-43d2-a57f-80293d811b2d.png)<br>
 
 ***
 
@@ -150,7 +149,7 @@ Vergewissern Sie sich, dass die Teleskopantenne vollständig ausgezogen ist, wen
 1. Legen Sie 3 AA-Mignon-Alkaline-Batterien oder -Akkus in das Batteriefach ein. Beachten Sie dabei die Polung der Batterien und setzen Sie diese gemäß des Diagramms auf der Rückseite des Radios ein.
 1. Das Display zeigt den Ladestand des Akkus sowie die Uhrzeit und die Weckzeit an.
 Ein- und Ausschalten des Radios<br>
-Drücken Sie die [POWER]-Taste kurz, um das Radio ein- oder auszuschalten.
+Drücken Sie die [POWER]-Taste kurz, um das Radio ein- oder auszuschalten.<br>
 **Hinweis:**<br>
 Wenn sich das Radio nicht einschalten lässt, überprüfen Sie bitte Folgendes:
 * Ob die Batterien korrekt eingesetzt wurden.
@@ -170,8 +169,8 @@ Wenn sich das Radio nicht einschalten lässt, überprüfen Sie bitte Folgendes:
 2. Drücken Sie die [ETM]-Taste kurz, um den Tuning-Modus aufzurufen. Es erscheint [ETM] auf dem Display.
 3. Drücken Sie die [ETM]-Taste, bis der automatische Sendersuchlauf innerhalb des gewählten Bandes beginnt.
 4. Wenn der Frequenzsuchlauf stoppt, können Sie mit dem [TUNING]-Drehknopf die gescannten Radiostationen abrufen.
-5. Nach einem kurzen Drücken der [VF] & [VM]-Taste verschwindet das ETM-Symbol.
-![image](https://user-images.githubusercontent.com/12202733/222972509-feb31400-9052-48de-be64-4ab5de996cc6.png)
+5. Nach einem kurzen Drücken der [VF] & [VM]-Taste verschwindet das ETM-Symbol.<br>
+![image](https://user-images.githubusercontent.com/12202733/222972509-feb31400-9052-48de-be64-4ab5de996cc6.png)<br>
 **Hinweise:**<br>
 * Für UKW-Sender sollten Sie die ETM-Funktion erneut ausführen, wenn Sie in einer anderen Stadt oder Land sind, um den aktuellen Senderspeicher zu nutzen.
 * Für MW-Stationen ist es empfehlenswert, die ETM-Funktion sowohl tagsüber als auch nachts durchzuführen, um mehr Stationen zu finden.
@@ -193,16 +192,16 @@ SW | 1 kHz | 5 kHz
 ### Methode 3: Automtische Sendersuche
 1. Schalten Sie das Radio ein und drücken Sie kurz die [VF]-Taste, die Frequenzanzeige blinkt.
 2. Drücken Sie die [VF]-Taste lange, um die Auto-Browse-Funktion zu aktivieren. Jeder Sender wird für 5 Sekunden angespielt.
-3. Um die Auto-Browse-Funktion zu beenden, drücken Sie einfach die [VF]-Taste.
-![image](https://user-images.githubusercontent.com/12202733/222972770-8dcc02fd-1219-4b6b-b4bf-8f9c5efabc48.png)
+3. Um die Auto-Browse-Funktion zu beenden, drücken Sie einfach die [VF]-Taste.<br>
+![image](https://user-images.githubusercontent.com/12202733/222972770-8dcc02fd-1219-4b6b-b4bf-8f9c5efabc48.png)<br>
 **Hinweis:**<br>
 Wenn der Sendersuchlauf bei einem Sender stoppt, drücken Sie einfach die [M]-Taste, um ihn zu speichern.
 
 ### Methode 4: Automatische Speicherplatzsuche
 1. Schalten Sie das Radio durch kurzes Drücken der [VM]-Taste ein. Der Speicherplatz (Pxxx) wird oben rechts für 5 Sekunden angezeigt.
 2. Drücken Sie die [VM]-Taste lange, bis "PRESET" blinkt, um von einem zum nächsten Speicherplatz zu scannen. Jeder Sender bleibt ca. 5 Sekunden lang stehen.
-3. Um die automatische Suche zu beenden, drücken Sie einfach die [VM]-Taste.
-<img width="109" alt="image" src="https://user-images.githubusercontent.com/12202733/222972785-3ec2b2af-f8ff-4e8e-921f-0b580fa88cb1.png">
+3. Um die automatische Suche zu beenden, drücken Sie einfach die [VM]-Taste.<br>
+<img width="109" alt="image" src="https://user-images.githubusercontent.com/12202733/222972785-3ec2b2af-f8ff-4e8e-921f-0b580fa88cb1.png"><br>
 **Hinweis:**<br>
 Lesen Sie bitte zuerst die Anleitung zum Arbeiten mit Speicherplätzen auf der nächsten Seite, bevor Sie diese Funktion nutzen.
 
@@ -222,8 +221,8 @@ Schalten Sie das Radio ein und wählen Sie das Band, für das Sie ATS ausführen
 Drücken Sie lange die [FM]- oder [MW/LW]-Taste, bis die "Preset"-Nummer (P001) in der Anzeige erscheint. Das Band wird vollständig gescannt und die Frequenzen werden gespeichert.<br>
 Für die SW-ATS-Funktion gibt es zwei Modi:<br>
 Modus A: Im SW-Band drücken Sie die [A/∨]-Taste lange, um ATS für Stationen in allen Kurzwellen-Bändern zu starten.<br>
-Modus B: Im SW-Band drücken Sie die [B/∧]-Taste lange, um ATS für Stationen im aktuellen Frequenzband zu starten.
-![image](https://user-images.githubusercontent.com/12202733/222972804-4db5286c-aa56-4f8e-b587-c3994898f95c.png)
+Modus B: Im SW-Band drücken Sie die [B/∧]-Taste lange, um ATS für Stationen im aktuellen Frequenzband zu starten.<br>
+![image](https://user-images.githubusercontent.com/12202733/222972804-4db5286c-aa56-4f8e-b587-c3994898f95c.png)<br>
 **Hinweis:**<br>
 Während des Auto-Tunings von FM, MW/LW oder SW (Modus A) werden vorab gespeicherte Radiosender automatisch von den neuen gefundenen Sendern überschrieben.
 Mit ATS in SW (Modus B) werden die vorhandenen Speicher nicht ersetzt. Alle neu gefundenen Sender werden in freie Speicherplätze gespeichert.
@@ -233,19 +232,19 @@ Mit ATS in SW (Modus B) werden die vorhandenen Speicher nicht ersetzt. Alle neu 
 2. Drücken Sie die [M]-Taste, während sie blinkt, um zu speichern oder warten Sie 3 Sekunden, um automatisch zu speichern. Wenn Sie den Sender in einem anderen Speicherplatz speichern möchten, drehen Sie den Einstellknopf und drücken Sie die [M]-Taste zur Bestätigung.
 
 ### Methode 3: ALLE SENDERSPEICHERPLÄTZE LÖSCHEN
-Um alle Sender-Speicherplätze zu löschen, drücken Sie kurz die [VM]-Taste, um in den VM Speicher-Modus zu gelangen. Halten Sie die [DELETE]-Taste für 3 Sekunden gedrückt, bis "dEL" angezeigt wird. Drücken Sie dann erneut die [DELETE]-Taste, um alle Speicherplätze zu löschen.
-![image](https://user-images.githubusercontent.com/12202733/222972868-91065f22-54bf-43df-8d69-f9d78ce4b483.png)
+Um alle Sender-Speicherplätze zu löschen, drücken Sie kurz die [VM]-Taste, um in den VM Speicher-Modus zu gelangen. Halten Sie die [DELETE]-Taste für 3 Sekunden gedrückt, bis "dEL" angezeigt wird. Drücken Sie dann erneut die [DELETE]-Taste, um alle Speicherplätze zu löschen.<br>
+![image](https://user-images.githubusercontent.com/12202733/222972868-91065f22-54bf-43df-8d69-f9d78ce4b483.png)<br>
 **Hinweis:**
 Bitte beachten Sie, dass die Löschfunktion automatisch beendet wird, wenn "dEL" länger als 3 Sekunden ohne Bestätigung blinkt.
 
 ## EINSCHLAF-FUNKTION (SLEEP)
 Mit der Einschlaf-Funktion können Sie die Zeit einstellen, nach der das Radio automatisch ausgeschaltet wird. Die Standardeinstellung für die automatische Abschaltung beträgt 30 Minuten, wenn Sie das Radio durch kurzes Drücken der [POWER]-Taste einschalten.
-Um den Sleep-Timer zu ändern, halten Sie die [POWER]-Taste gedrückt, bis [ON / 01 bis 120] & [SLEEP] auf dem Display erscheint. Drehen Sie den [TUNING]-Knopf, um den Sleep-Timer von 1 bis 120 Minuten einzustellen oder wählen Sie dauerhaft "On". Warten Sie 3 Sekunden, bis "SLEEP" aufhört zu blinken.
+Um den Sleep-Timer zu ändern, halten Sie die [POWER]-Taste gedrückt, bis [ON / 01 bis 120] & [SLEEP] auf dem Display erscheint. Drehen Sie den [TUNING]-Knopf, um den Sleep-Timer von 1 bis 120 Minuten einzustellen oder wählen Sie dauerhaft "On". Warten Sie 3 Sekunden, bis "SLEEP" aufhört zu blinken.<br>
 **Hinweis:**<br>
 Bitte beachten Sie, dass Sie mit einem kurzen Druck auf die [POWER]-Taste den voreingestellten Sleep-Timer verwenden und mit einem langen Druck den Timer ändern können.
 
 ## EINSTELLEN DER UHRZEIT
-Um die Uhrzeit einzustellen, halten Sie die [TIME]-Taste lange gedrückt, bis die Stunden blinken. Verwenden Sie dann den [TUNING]-Knopf, um die richtige Stunde einzustellen. Kurzes Drücken der [TIME]-Taste zeigt dann die Minuten an, welche Sie ebenfalls mit dem [TUNING]-Knopf einstellen können. Zum Beenden drücken Sie erneut die [TIME]-Taste.
+Um die Uhrzeit einzustellen, halten Sie die [TIME]-Taste lange gedrückt, bis die Stunden blinken. Verwenden Sie dann den [TUNING]-Knopf, um die richtige Stunde einzustellen. Kurzes Drücken der [TIME]-Taste zeigt dann die Minuten an, welche Sie ebenfalls mit dem [TUNING]-Knopf einstellen können. Zum Beenden drücken Sie erneut die [TIME]-Taste.<br>
 **Hinweis:**<br>
 Alternativ können Sie die Uhrzeit auch direkt über die Tastatur eingeben.
 
@@ -297,13 +296,13 @@ Schalten Sie das Radio aus und halten Sie die Taste [🔕/0] gedrückt, bis "OFF
 
 ## EIN- / AUSSCHALTEN DER INTELLIGENTEN BELEUCHTUNGS-FUNKTION:
 Das Radio verfügt über eine intelligente Beleuchtungs-Funktion, die die Hintergrundbeleuchtung für 3 Sekunden einschaltet, wenn Sie Sender einstellen oder eine Taste betätigen.
-Um die Funktion auszuschalten, halten Sie die Taste [] gedrückt, wenn das Radio ausgeschaltet ist, bis das Display "OFF" anzeigt. Um sie wieder einzuschalten, drücken Sie lange auf die Taste [], bis "ON" im Display erscheint.
+Um die Funktion auszuschalten, halten Sie die Taste [] gedrückt, wenn das Radio ausgeschaltet ist, bis das Display "OFF" anzeigt. Um sie wieder einzuschalten, drücken Sie lange auf die Taste [], bis "ON" im Display erscheint.<br>
 **Hinweis:**<br>
 Nach dem Abschalten der intelligenten Beleuchtungs-Funktion können Sie die [LIGHT / SNOOZE]-Taste weiterhin verwenden, um die Hintergrundbeleuchtung ein- oder auszuschalten.
 
 ## EIN- / AUSSCHALTEN DER LADEFUNKTION & WECHSELN DER BATTERIEVERBRAUCHSANZEIGE:
 AKKU:<br>
-Um die Verbrauchsanzeige für NiMh Akkus anzupassen und die Ladefunktion zu aktivieren, drücken und halten Sie die Taste bis "CHA On" & "NI-MH BAT" 🔋 angezeigt werden. Verwenden Sie dazu das mitgelieferte USB-Kabel.
+Um die Verbrauchsanzeige für NiMh Akkus anzupassen und die Ladefunktion zu aktivieren, drücken und halten Sie die Taste bis "CHA On" & "NI-MH BAT" 🔋 angezeigt werden. Verwenden Sie dazu das mitgelieferte USB-Kabel.<br>
 **Hinweis:**<br>
 Wenn Sie Akkus verwenden möchten, sollten Sie das Radio auf NiMh Akkus umschalten, damit die Ladestandsanzeige korrekt angezeigt wird und die Ladefunktion aktiviert wird.
 
@@ -315,11 +314,10 @@ Bitte installieren Sie keine externe UKW/KW-Antenne in Bereichen mit häufigen G
 Um die eingebaute Ladefunktion zu aktivieren, legen Sie bei ausgeschaltetem Radio drei UM3 (AA) Mignon-Akkus ein und drücken Sie dann die Taste 🔋[Batterie], bis das Display "CHAOn" und "Ni-MH Bat" anzeigt.
 Es gibt zwei Möglichkeiten, das Radio aufzuladen:
 1. Verwenden Sie einen beliebigen externen 5V-Adapter mit USB-Stecker. (Radioseitig: Mini-USB) Schließen Sie den Adapter an das Radio an und das Symbol auf dem Display zeigt den ungefähren Ladestand an. Bei vollständig aufgeladenen Akkus hört die Ladestandsanzeige auf zu blinken.
-2. Sie können das Radio auch mit jedem beliebigen USB-Ladekabel an Ihrem Computer aufladen.       
+2. Sie können das Radio auch mit jedem beliebigen USB-Ladekabel an Ihrem Computer aufladen.<br>    
 **Hinweise zur Ladeleistung:**
 1. Nutzen Sie die Akkus möglichst bis die Ladestandsanzeige „leer“ zeigt. Dauerhaftes und frühzeitiges Laden schadet der Akkukapazität.
-2. Verwenden Sie nur gleichartige oder vollständig geladene Akkus/Batterien.
-
+2. Verwenden Sie nur gleichartige oder vollständig geladene Akkus/Batterien.<br>
 **ACHTUNG:**<br>
 Wenn Sie nicht-wiederaufladbare Batterien im Radio aufladen, kann dies zum Auslaufen oder zum Platzen der Batterien führen. Ihr Radio könnte beschädigt werden.
 
