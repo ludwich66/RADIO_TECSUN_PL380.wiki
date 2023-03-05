@@ -1,8 +1,6 @@
 # TECSUN PL-380 DSP RADIO<br>Bedienungsanleitung 
 
-🔔 Glocke
-📢 Lautsprecher
-🔑 Schlüssel / Key
+
 
 ## PL-380 Blockschaltbild
 ![image](https://user-images.githubusercontent.com/12202733/222965982-bffa76c7-7048-4f68-9166-da5a5280db13.png)
@@ -69,6 +67,15 @@ _Das Blockschaltbild des PL-380 Empfängers zeigt, dass der Empfang des analogen
 16. UKW-Stereo-Statusanzeige
 17. Band-Indikator (UKW, MW, SW, LW)
 18. Akku / Batterie-Anzeige
+
+🔔 Glocke aktiviert
+🔕 Glocke deaktiviert
+📢 Lautsprecher
+🔑 Schlüssel / Key
+🔋 Batterie
+
+***
+***
 
 ## KURZANLEITUNG
 
@@ -289,7 +296,7 @@ Standardmäßig werden 10kHz-Schritte für den MW (AM) Rundfunk verwendet und di
 Schalten Sie das Radio aus und halten Sie die Taste [MW/LW] gedrückt, bis "LW ON" oder "LW OFF" im Display erscheint, um die LW-Funktion ein- oder auszuschalten.
 
 ## EIN- / AUSSCHALTEN DER QUITTUNGSTÖNE ("Bi"-Sound):
-Schalten Sie das Radio aus und halten Sie die Taste [/0] gedrückt, bis "OFF" oder "ON" im Display erscheint. Wenn "OFF" angezeigt wird, sind die Töne ausgeschaltet.
+Schalten Sie das Radio aus und halten Sie die Taste [🔕/0] gedrückt, bis "OFF" oder "ON" im Display erscheint. Wenn "OFF" angezeigt wird, sind die Töne ausgeschaltet.
 
 ## EIN- / AUSSCHALTEN DER INTELLIGENTEN BELEUCHTUNGS-FUNKTION:
 Das Radio verfügt über eine intelligente Beleuchtungs-Funktion, die die Hintergrundbeleuchtung für 3 Sekunden einschaltet, wenn Sie Sender einstellen oder eine Taste betätigen.
@@ -299,7 +306,7 @@ Nach dem Abschalten der intelligenten Beleuchtungs-Funktion können Sie die [LIG
 
 ## EIN- / AUSSCHALTEN DER LADEFUNKTION & WECHSELN DER BATTERIEVERBRAUCHSANZEIGE:
 AKKU:<br>
-Um die Verbrauchsanzeige für NiMh Akkus anzupassen und die Ladefunktion zu aktivieren, drücken und halten Sie die Taste bis "CHA On" & "NI-MH BAT" angezeigt werden. Verwenden Sie dazu das mitgelieferte USB-Kabel.
+Um die Verbrauchsanzeige für NiMh Akkus anzupassen und die Ladefunktion zu aktivieren, drücken und halten Sie die Taste bis "CHA On" & "NI-MH BAT" 🔋 angezeigt werden. Verwenden Sie dazu das mitgelieferte USB-Kabel.
 
 **Hinweis:**<br>
 Wenn Sie Akkus verwenden möchten, sollten Sie das Radio auf NiMh Akkus umschalten, damit die Ladestandsanzeige korrekt angezeigt wird und die Ladefunktion aktiviert wird.
@@ -327,3 +334,5 @@ Wenn Sie nicht-wiederaufladbare Batterien im Radio aufladen, kann dies zum Ausla
 3. Legen Sie nur Batterien oder Akkus mit dem gleichen Ladestand ein, um falsche Ladestandanzeigen zu vermeiden.
 4. Wenn Sie das Radio über einen längeren Zeitraum nicht verwenden, entfernen Sie die Batterien, um Schäden zu verhindern.
 
+
+***
