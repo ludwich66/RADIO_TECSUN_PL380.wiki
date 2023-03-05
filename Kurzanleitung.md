@@ -15,7 +15,7 @@ In der Alarm-Sektion bedeutet [ ] Alarm ist auf Radio eingestellt; [ ] bedeutet 
 
 ## RADIO HÖREN
 Drücken Sie kurz die Taste [POWER], um Ihr Radio einzuschalten.<br>
-Wählen Sie FM durch Drücken der Taste [FM], MW und LW durch Drücken der Taste [MW/LW], SW durch Drücken der Tasten [ ] oder [ ] sequentiell, bis Sie das gewünschte Meterband ausgewählt haben (die Meterbandnummer blinkt in der oberen rechten Ecke des Displays).<br>
+Wählen Sie FM durch Drücken der Taste [FM], MW und LW durch Drücken der Taste [MW/LW], SW durch Drücken der Tasten [∨] oder [∧] sequentiell, bis Sie das gewünschte Meterband ausgewählt haben (die Meterbandnummer blinkt in der oberen rechten Ecke des Displays).<br>
 Drehen Sie den [TUNING]-Knopf, um den gewünschten Radiosender auszuwählen.<br>
 Sie können auch die Frequenz direkt über die numerischen Tasten eingeben.<br>
 Passen Sie den Lautstärkepegel an, indem Sie den [VOLUME]-Knopf drehen.
